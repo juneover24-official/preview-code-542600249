@@ -1,14 +1,6 @@
 {
   "qq_number": "542600249",
   "group_number": "1139264438",
-  "updated_at": "2026-12-06T09:01:25+00:00",
-  "skins": [
-    {
-      "name": "乐妍底包",
-      "file": "音の小宅兔小音.bdi",
-      "thumb": "音の小宅兔小音.bdi_py_26_light_thumb.png",
-      "full": "音の小宅兔小音.bdi_py_26_light_thumb.png",
-      "file_id": "e8d6d6dac52ea98f9e96eab50bc50b6b"
-    }
-  ]
+  "updated_at": "2026-12-06T09:01:31+00:00",
+  "skins": []
 }

@@ -1,7 +1,7 @@
 {
   "qq_number": "542600249",
   "group_number": "1139264438",
-  "updated_at": "2026-12-06T08:56:16+00:00",
+  "updated_at": "2026-12-06T08:56:28+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -21,6 +21,12 @@
       "file": "音の修改.bdi",
       "thumb": "音の修改.bdi_py_26_light_thumb.png",
       "full": "音の修改.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "音の.bdi",
+      "thumb": "音の.bdi_py_26_light_thumb.png",
+      "full": "音の.bdi_py_26_light_thumb.png"
     }
   ]
 }

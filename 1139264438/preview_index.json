@@ -1,7 +1,7 @@
 {
   "qq_number": "542600249",
   "group_number": "1139264438",
-  "updated_at": "2026-12-06T09:13:00+00:00",
+  "updated_at": "2026-12-06T09:13:15+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -20,6 +20,12 @@
       "file": "音の小宅兔玥玥.bds",
       "thumb": "音の小宅兔玥玥.bds_py_26_light_thumb.png",
       "full": "音の小宅兔玥玥.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "音の小宅兔佳佳.bds",
+      "thumb": "音の小宅兔佳佳.bds_py_26_light_thumb.png",
+      "full": "音の小宅兔佳佳.bds_py_26_light_thumb.png"
     }
   ]
 }
